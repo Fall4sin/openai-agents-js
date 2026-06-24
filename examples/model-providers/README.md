@@ -14,3 +14,7 @@ This directory contains small scripts showing how to integrate custom model prov
   ```bash
   pnpm -F model-providers start:custom-example-provider
   ```
+- `custom-example-mock-provider.ts` – Use `MockOpenAIProvider` to run a local mock LLM provider without an OpenAI API call.
+  ```bash
+  pnpm -F model-providers start:custom-example-mock-provider
+  ```

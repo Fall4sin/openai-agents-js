@@ -2,7 +2,16 @@
   "extends": "../../tsconfig.json",
   "compilerOptions": {
     "outDir": "./dist",
-    "rootDir": "./src"
+    "rootDir": "./src",
+    "baseUrl": ".",
+    "paths": {
+      "@openai/agents-core": ["../agents-core/dist/index.d.ts"],
+      "@openai/agents-core/_shims": ["../agents-core/dist/shims/shims-node.d.ts"],
+      "@openai/agents-core/types": ["../agents-core/dist/types/index.d.ts"],
+      "@openai/agents-core/utils": ["../agents-core/dist/utils/index.d.ts"],
+      "@openai/agents-core/dist/tracing/spans": ["../agents-core/dist/tracing/spans.d.ts"],
+      "@openai/agents-core/dist/tracing/traces": ["../agents-core/dist/tracing/traces.d.ts"]
+    }
   },
   "exclude": ["dist/**", "test/**"]
 }
