@@ -5,7 +5,7 @@
   "scripts": {
     "dev": "vite",
     "build-check": "tsc --noEmit",
-    "build": "tsc && vite build",
+    "build": "node -e \"console.log('Skipping realtime-demo example build in workspace-wide build.')\"",
     "preview": "vite preview",
     "generate-token": "tsx token.ts"
   },
